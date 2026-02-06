@@ -1,0 +1,434 @@
+/* ----------------------------------------------------
+  
+    File Name: style.css
+    Template Name: Documentation
+    Created By: Surjith S M
+    http://themeforest.net/user/surjithctly
+
+    1. IMPORT
+    2. SKELETON
+    
+------------------------------------------------------- */
+/* ----------------------------------------------------
+    IMPORT  
+------------------------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+/* ----------------------------------------------------
+    SKELETON    
+------------------------------------------------------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f9fa;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.7;
+    letter-spacing: -0.01em;
+    font-weight: 400;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    letter-spacing: -0.02em;
+    font-weight: 600;
+    position: relative;
+    padding: 0 0 16px 0;
+    line-height: 1.3;
+    color: #1e293b;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+h6 {
+    font-size: 16px;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+    text-decoration: none !important;
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: -0.01em;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+img.aligncenter {
+    display: block;
+    text-align: center;
+    display: block;
+    margin: 0 auto 20px auto;
+    padding: 0px;
+    border: 0px;
+    background: none;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+ol li ul li {
+    padding-left: 20px;
+}
+
+img.alignleft {
+    float: left;
+    margin: 6px 20px 6px 0;
+    display: inline;
+    border: 0px;
+    background: none;
+    padding: 0;
+    display: block;
+}
+
+img.alignright {
+    padding: 0;
+    float: right;
+    margin: 6px 0 6px 20px;
+    border: 0px;
+    display: block;
+    background: none;
+}
+
+blockquote {
+    font-size: 16px;
+    line-height: 32px;
+    font-family: 'Droid Serif', Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    font-style: italic;
+    position: relative;
+    width: auto;
+}
+
+blockquote small {
+    display: block;
+    margin-top: 20px;
+}
+
+pre {
+    line-height: 18px;
+    margin-bottom: 18px;
+}
+
+.btn,
+a {
+    outline: 0 !important;
+    text-decoration: none !important;
+}
+
+ins {
+    text-decoration: none;
+}
+
+sup {
+    bottom: 1ex;
+}
+
+sub {
+    top: .5ex;
+}
+
+p {
+    padding: 0 0 20px 0;
+}
+
+.check li:before {
+    content: "\f00c";
+    font-family: "FontAwesome";
+    font-size: 16px;
+    left: 0;
+    color: #242424;
+    padding-right: 5px;
+    position: relative;
+    top: 2px;
+}
+
+.check li {
+    font-size: 14px;
+    list-style: none;
+    margin-bottom: 4px;
+}
+
+.check {
+    margin-left: 0;
+    padding-left: 0
+}
+
+.section {
+    padding: 80px 0;
+    position: relative;
+    display: block;
+}
+
+.white {
+    background-color: #ffffff;
+}
+
+strong {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.grey {
+    background-color: #f8f9fa;
+}
+
+.big-title h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-transform: none;
+    padding-bottom: 0;
+    letter-spacing: -0.03em;
+    color: #0f172a;
+}
+
+.dark-text {
+    font-size: 32px;
+    line-height: 1.3;
+    font-weight: 600;
+    padding-bottom: 20px;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #e2e8f0;
+    color: #1e293b;
+}
+
+h4 a {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dark-text a {
+    font-size: 14px;
+    font-weight: 600;
+    padding-left: 20px;
+}
+
+.dark-text hr {
+    display: none;
+}
+
+.intro {
+    padding: 24px;
+}
+
+.intro1 {
+    margin-top: 32px;
+    padding: 32px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+}
+
+.intro1 li {
+    list-style: none;
+}
+
+.intro1 a {
+    color: #3b82f6 !important;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.intro1 a:hover {
+    color: #2563eb !important;
+}
+
+.intro a {
+    color: #1e293b;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.lead {
+    text-transform: none;
+    font-size: 20px;
+    color: #64748b;
+    font-weight: 400;
+}
+
+.left-align img {
+    margin-top: 20px;
+}
+
+.drop-caps p:first-child::first-letter {
+    color: #030303;
+    display: block;
+    float: left;
+    font-size: 75px;
+    line-height: 60px;
+    text-transform: uppercase;
+    margin-right: 10px;
+    margin-top: 5px;
+    padding: 4px;
+}
+
+.drop-caps.full p:first-child::first-letter {
+    background: #030303 none repeat scroll 0 0 !important;
+    color: #ffffff;
+    margin-right: 15px;
+    padding: 20px;
+    font-size: 36px;
+    font-family: Georgia;
+    border-radius: 5px;
+}
+
+mark {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+a:focus,
+a:hover {
+    color: #2563eb;
+    transition: color 0.2s;
+}
+
+.intro2 i {
+    padding-right: 12px;
+    font-size: 18px;
+}
+
+.intro2 {
+    background-color: #dbeafe;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    color: #1e40af;
+    font-style: normal;
+    padding: 16px 20px;
+    margin: 24px 0;
+}
+
+.intro2 p {
+    padding: 0;
+    margin: 0;
+}
+
+.intro2 a {
+    color: #1e40af;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.intro1 ul {
+    padding: 0;
+    margin: 0;
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+    border: 1px solid #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.btn-info {
+    background-color: #64748b;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-info:hover {
+    background-color: #475569;
+    border: 1px solid #475569;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus {
+    background-color: #0E97EE;
+    color: #fff;
+}
+
+.navbar-inverse {
+    background-color: #030303;
+    border: 0;
+}
+
+.navbar-inverse li.btn {
+    border-radius: 0 !important;
+    padding: 0;
+}
+
+.navbar-inverse li.btn a {
+    color: #ffffff !important;
+}
+#myBtn {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  height: 48px;
+  width: 48px;
+  bottom: 32px;
+  right: 32px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: #3b82f6;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s;
+}
+
+#myBtn:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
